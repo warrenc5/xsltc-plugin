@@ -12,25 +12,20 @@
     <packaging>maven-plugin</packaging>
     <version>1.1</version>
     <name>xsltc-maven-plugin</name>
-    <url>http://www.mofokom.eu/site/${groupId}/${artifactId}/</url>
+    <url>https://git.devnull.com.au/wozza/${project.groupId}-${project.artifactId}</url>
 
     <distributionManagement>
         <snapshotRepository>
-            <id>mofokom-public</id>
-            <name>mofokom-public</name>
-            <url>http://www.mofokom.eu/maven/snapshots-public</url>
+            <id>devnull</id>
+            <name>${project.groupId}-${project.artifactId}</name>
+            <url>https://mvn.devnull.com.au/snapshots</url>
             <uniqueVersion>false</uniqueVersion>
         </snapshotRepository>
         <repository>
-            <id>mofokom-public</id>
-            <name>mofokom-public</name>
-            <url>http://www.mofokom.eu/maven/release-public</url>
-            <uniqueVersion>false</uniqueVersion>
+            <id>devnull</id>
+            <name>${project.groupId}-${project.artifactId}</name>
+            <url>https://mvn.devnull.com.au/releases</url>
         </repository>
-        <site>
-            <id>mofokom</id>
-            <url>scp://${site.url}/${project.groupId}/${artifactId}</url>
-        </site>
     </distributionManagement>
 
     <developers>
@@ -70,7 +65,7 @@
             <version>2.7.2</version>
             <scope>runtime</scope>
         </dependency>
-               
+
         <dependency>
             <groupId>xerces</groupId>
             <artifactId>xercesImpl</artifactId>
@@ -124,10 +119,10 @@
     </build>
 
     <scm>
-        <connection>scm:svn:svn://localhost/xsltc</connection>
-        <developerConnection>scm:svn:svn://localhost/xsltc</developerConnection>
+        <connection>scm:git:https://git.devnull.com.au/wozza/${project.groupId}-${project.artifactId}.git</connection>
+        <developerConnection>scm:git:ssh://git@git.devnull.com.au/wozza/${project.groupId}-${project.artifactId}.git</developerConnection>
         <tag>HEAD</tag>
-        <url>svn://localhost/xsltc</url>
+        <url>https://git.devnull.com.au/wozza/${project.groupId}-${project.artifactId}</url>
     </scm>
 
     <!--
